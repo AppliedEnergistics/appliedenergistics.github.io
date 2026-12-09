@@ -12387,5 +12387,71 @@
         "url": "https://api.github.com/repos/AppliedEnergistics/Applied-Energistics-2/releases/assets/761468079"
       }
     }
+  },
+  "v26.3.3-alpha": {
+    "source": "github",
+    "modVersion": "26.3.3-alpha",
+    "modLoaders": [
+      "forge"
+    ],
+    "releaseType": "stable",
+    "gameVersions": [],
+    "url": "https://github.com/AppliedEnergistics/Applied-Energistics-2/releases/tag/v26.3.3-alpha",
+    "tagName": "v26.3.3-alpha",
+    "published": 1796760761000,
+    "changelog": "## What's Changed\n* Fix matter cannon particle direction and trail length by @JoelCranston in https://github.com/AppliedEnergistics/Applied-Energistics-2/pull/9003\n* Only update charger clients when it actually drew power by @JoelCranston in https://github.com/AppliedEnergistics/Applied-Energistics-2/pull/9004\n* Fix Curios integration handing out stack copies instead of live stacks by @shartte in https://github.com/AppliedEnergistics/Applied-Energistics-2/pull/9107\n* Fix block update in the destination level of spatial transitions by @kotisoff in https://github.com/AppliedEnergistics/Applied-Energistics-2/pull/9112\n* 26.3 Fix double slabs dropping single when destroyed by @tiger31 in https://github.com/AppliedEnergistics/Applied-Energistics-2/pull/9114\n* Fix ForgeEnergyAdapter permanently refusing FE after a commit leftover (#9120) by @shartte in https://github.com/AppliedEnergistics/Applied-Energistics-2/pull/9124\n\n## New Contributors\n* @kotisoff made their first contribution in https://github.com/AppliedEnergistics/Applied-Energistics-2/pull/9112\n* @tiger31 made their first contribution in https://github.com/AppliedEnergistics/Applied-Energistics-2/pull/9114\n\n**Full Changelog**: https://github.com/AppliedEnergistics/Applied-Energistics-2/compare/v26.3.2-alpha...v26.3.3-alpha",
+    "assets": {
+      "guide-assets": {
+        "filename": "guide-assets.zip",
+        "size": 10810791,
+        "browser_download_url": "https://github.com/AppliedEnergistics/Applied-Energistics-2/releases/download/v26.3.3-alpha/guide-assets.zip",
+        "url": "https://api.github.com/repos/AppliedEnergistics/Applied-Energistics-2/releases/assets/852125109"
+      },
+      "api": {
+        "filename": "appliedenergistics2-26.3.3-alpha-api.jar",
+        "size": 696584,
+        "browser_download_url": "https://github.com/AppliedEnergistics/Applied-Energistics-2/releases/download/v26.3.3-alpha/appliedenergistics2-26.3.3-alpha-api.jar",
+        "url": "https://api.github.com/repos/AppliedEnergistics/Applied-Energistics-2/releases/assets/852118909"
+      },
+      "mod": {
+        "filename": "appliedenergistics2-26.3.3-alpha.jar",
+        "size": 8414741,
+        "browser_download_url": "https://github.com/AppliedEnergistics/Applied-Energistics-2/releases/download/v26.3.3-alpha/appliedenergistics2-26.3.3-alpha.jar",
+        "url": "https://api.github.com/repos/AppliedEnergistics/Applied-Energistics-2/releases/assets/852118908"
+      }
+    }
+  },
+  "v26.1.15-beta": {
+    "source": "github",
+    "modVersion": "26.1.15-beta",
+    "modLoaders": [
+      "forge"
+    ],
+    "releaseType": "stable",
+    "gameVersions": [],
+    "url": "https://github.com/AppliedEnergistics/Applied-Energistics-2/releases/tag/v26.1.15-beta",
+    "tagName": "v26.1.15-beta",
+    "published": 1796760759000,
+    "changelog": "## What's Changed\n* Backport: Fix matter cannon particle direction and trail length by @shartte in https://github.com/AppliedEnergistics/Applied-Energistics-2/pull/9103\n* Only update charger clients when it actually drew power (#9004) by @shartte in https://github.com/AppliedEnergistics/Applied-Energistics-2/pull/9106\n* Backport: Fix Curios integration handing out stack copies instead of live stacks (#9107) by @shartte in https://github.com/AppliedEnergistics/Applied-Energistics-2/pull/9108\n* Fix #9041: Reset ForgeEnergyAdapter buffer after root commit by @vtlinneverdie-max in https://github.com/AppliedEnergistics/Applied-Energistics-2/pull/9120\n\n## New Contributors\n* @vtlinneverdie-max made their first contribution in https://github.com/AppliedEnergistics/Applied-Energistics-2/pull/9120\n\n**Full Changelog**: https://github.com/AppliedEnergistics/Applied-Energistics-2/compare/v26.1.14-beta...v26.1.15-beta",
+    "assets": {
+      "guide-assets": {
+        "filename": "guide-assets.zip",
+        "size": 10419074,
+        "browser_download_url": "https://github.com/AppliedEnergistics/Applied-Energistics-2/releases/download/v26.1.15-beta/guide-assets.zip",
+        "url": "https://api.github.com/repos/AppliedEnergistics/Applied-Energistics-2/releases/assets/852123682"
+      },
+      "api": {
+        "filename": "appliedenergistics2-26.1.15-beta-api.jar",
+        "size": 696584,
+        "browser_download_url": "https://github.com/AppliedEnergistics/Applied-Energistics-2/releases/download/v26.1.15-beta/appliedenergistics2-26.1.15-beta-api.jar",
+        "url": "https://api.github.com/repos/AppliedEnergistics/Applied-Energistics-2/releases/assets/852120988"
+      },
+      "mod": {
+        "filename": "appliedenergistics2-26.1.15-beta.jar",
+        "size": 8405323,
+        "browser_download_url": "https://github.com/AppliedEnergistics/Applied-Energistics-2/releases/download/v26.1.15-beta/appliedenergistics2-26.1.15-beta.jar",
+        "url": "https://api.github.com/repos/AppliedEnergistics/Applied-Energistics-2/releases/assets/852120852"
+      }
+    }
   }
 }
