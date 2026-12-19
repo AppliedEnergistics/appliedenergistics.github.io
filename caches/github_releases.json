@@ -12453,5 +12453,38 @@
         "url": "https://api.github.com/repos/AppliedEnergistics/Applied-Energistics-2/releases/assets/852120852"
       }
     }
+  },
+  "v26.4.1-alpha": {
+    "source": "github",
+    "modVersion": "26.4.1-alpha",
+    "modLoaders": [
+      "forge"
+    ],
+    "releaseType": "stable",
+    "gameVersions": [],
+    "url": "https://github.com/AppliedEnergistics/Applied-Energistics-2/releases/tag/v26.4.1-alpha",
+    "tagName": "v26.4.1-alpha",
+    "published": 1797627866000,
+    "changelog": "## What's Changed\n* Port to Minecraft 26.4.1\n* Add dark mode for AE2 screens\n* AE-style slot highlight, also for terminal slots\n* Fix pattern access terminal slots, facade item rendering, a crash rendering fluids in item lists, and a duplicate guidebook tip\n\n**Full Changelog**: https://github.com/AppliedEnergistics/Applied-Energistics-2/compare/v26.3.3-alpha...v26.4.1-alpha\n",
+    "assets": {
+      "guide-assets": {
+        "filename": "guide-assets.zip",
+        "size": 10798405,
+        "browser_download_url": "https://github.com/AppliedEnergistics/Applied-Energistics-2/releases/download/v26.4.1-alpha/guide-assets.zip",
+        "url": "https://api.github.com/repos/AppliedEnergistics/Applied-Energistics-2/releases/assets/903020341"
+      },
+      "api": {
+        "filename": "appliedenergistics2-26.4.1-alpha-api.jar",
+        "size": 696608,
+        "browser_download_url": "https://github.com/AppliedEnergistics/Applied-Energistics-2/releases/download/v26.4.1-alpha/appliedenergistics2-26.4.1-alpha-api.jar",
+        "url": "https://api.github.com/repos/AppliedEnergistics/Applied-Energistics-2/releases/assets/903015578"
+      },
+      "mod": {
+        "filename": "appliedenergistics2-26.4.1-alpha.jar",
+        "size": 8524773,
+        "browser_download_url": "https://github.com/AppliedEnergistics/Applied-Energistics-2/releases/download/v26.4.1-alpha/appliedenergistics2-26.4.1-alpha.jar",
+        "url": "https://api.github.com/repos/AppliedEnergistics/Applied-Energistics-2/releases/assets/903015584"
+      }
+    }
   }
 }
