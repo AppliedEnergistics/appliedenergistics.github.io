@@ -12519,5 +12519,38 @@
         "url": "https://api.github.com/repos/AppliedEnergistics/Applied-Energistics-2/releases/assets/910587345"
       }
     }
+  },
+  "v26.4.2-alpha": {
+    "source": "github",
+    "modVersion": "26.4.2-alpha",
+    "modLoaders": [
+      "forge"
+    ],
+    "releaseType": "stable",
+    "gameVersions": [],
+    "url": "https://github.com/AppliedEnergistics/Applied-Energistics-2/releases/tag/v26.4.2-alpha",
+    "tagName": "v26.4.2-alpha",
+    "published": 1798849328000,
+    "changelog": "## What's Changed\n* Add sky stone styled variants of blocks and parts (#9147)\n  * Adds `sky_stone_` variants of most blocks and parts using the dark textures from the AE2 dark mode asset pack. Sky stone dust converts a block or part to its sky-stone variant, and certus quartz dust converts it back (in a crafting grid or in-world, keeping contents).\n* Update JEI to 32.5.0.16 (#9149)\n\n**Full Changelog**: https://github.com/AppliedEnergistics/Applied-Energistics-2/compare/v26.4.1-alpha...v26.4.2-alpha\n",
+    "assets": {
+      "guide-assets": {
+        "filename": "guide-assets.zip",
+        "size": 11720528,
+        "browser_download_url": "https://github.com/AppliedEnergistics/Applied-Energistics-2/releases/download/v26.4.2-alpha/guide-assets.zip",
+        "url": "https://api.github.com/repos/AppliedEnergistics/Applied-Energistics-2/releases/assets/986695274"
+      },
+      "api": {
+        "filename": "appliedenergistics2-26.4.2-alpha-api.jar",
+        "size": 697990,
+        "browser_download_url": "https://github.com/AppliedEnergistics/Applied-Energistics-2/releases/download/v26.4.2-alpha/appliedenergistics2-26.4.2-alpha-api.jar",
+        "url": "https://api.github.com/repos/AppliedEnergistics/Applied-Energistics-2/releases/assets/986687227"
+      },
+      "mod": {
+        "filename": "appliedenergistics2-26.4.2-alpha.jar",
+        "size": 8887257,
+        "browser_download_url": "https://github.com/AppliedEnergistics/Applied-Energistics-2/releases/download/v26.4.2-alpha/appliedenergistics2-26.4.2-alpha.jar",
+        "url": "https://api.github.com/repos/AppliedEnergistics/Applied-Energistics-2/releases/assets/986687230"
+      }
+    }
   }
 }
